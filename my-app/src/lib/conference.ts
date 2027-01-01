@@ -11,7 +11,7 @@ export type ScheduleDay = {
 
 export type ConferenceSchedule = Record<string, ScheduleDay>;
 
-export const conferenceDates = "Friday March 12 - Sunday March 14";
+export const conferenceDates = "Thursday March 11 - Saturday March 13";
 export const conferenceLocation = "Bangkok, Thailand";
 
 export const registrationLinks = {
@@ -39,14 +39,14 @@ export const videoPromo = {
 
 export const schedules: ConferenceSchedule = {
   day1: {
-    date: "Day 1 - Friday - March 12, 2027",
+    date: "Day 1 - Thursday - March 11, 2027",
     events: [
       { time: "19:00", title: "Arrival in Thailand", location: "Airports" },
       { time: "21:00", title: "Welcome and Registration", location: "The Grace Amphawa" },
     ],
   },
   day2: {
-    date: "Day 2 - Saturday - March 13, 2027",
+    date: "Day 2 - Friday - March 12, 2027",
     events: [
       { time: "08:00", title: "Breakfast", location: "Breakfast Hall" },
       { time: "09:00", title: "Orientation", location: "Conference Hall" },
@@ -57,7 +57,7 @@ export const schedules: ConferenceSchedule = {
     ],
   },
   day3: {
-    date: "Day 3 - Sunday - March 14, 2027",
+    date: "Day 3 - Saturday - March 13, 2027",
     events: [
       { time: "07:00", title: "Check-Out", location: "Conference Hall" },
       { time: "07:00", title: "Breakfast", location: "Breakfast Hall" },
@@ -161,7 +161,7 @@ export const announcementsList = [
   },
   {
     title: "Welcome to SEA Conference 2027",
-    message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2027! The conference will be held at The Grace Amphawa in Bangkok, Thailand from March 12-14.",
+    message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2027! The conference will be held at The Grace Amphawa in Bangkok, Thailand from March 11-13.",
     date: "March 8, 2027",
   },
 ];
