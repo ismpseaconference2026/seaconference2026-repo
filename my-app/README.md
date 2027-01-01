@@ -1,10 +1,10 @@
-# ISMP Southeast Asia Conference 2026
+# ISMP Southeast Asia Conference 2027
 
 A marketing and registration landing page for the ISMP Southeast Asia Conference, built with Next.js, React, TypeScript, and Tailwind CSS.
 
 ## Overview
 
-This repo contains a single-page conference website aimed at students and international attendees traveling to Bangkok, Thailand from April 23 to April 26, 2026.
+This repo contains a single-page conference website aimed at students and international attendees traveling to Bangkok, Thailand from March 12 to March 14, 2027.
 
 Key features:
 - Hero section with conference title, dates, location, and registration buttons

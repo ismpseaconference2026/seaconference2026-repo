@@ -44,7 +44,7 @@ export default function HeroSection() {
           <h1 className="mt-6 text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl">
             Southeast Asia
             <span className="mt-2 block bg-gradient-to-r from-yellow-300 via-amber-200 to-white bg-clip-text text-transparent">
-              Conference 2026
+              Conference 2027
             </span>
           </h1>
 
