@@ -14,9 +14,14 @@ export type ConferenceSchedule = Record<string, ScheduleDay>;
 export const conferenceDates = "Thursday March 11 - Sunday March 14";
 export const conferenceLocation = "Bangkok, Thailand";
 
+// TODO: Replace placeholder URLs for Indonesia, Vietnam, and Other with real registration form links
 export const registrationLinks = {
-  thailand: "https://docs.google.com/forms/d/e/1FAIpQLSepAU0XP41ak7J53_-2-dUW_EXvZ4LoREgJPMGjvZ1MrzBuew/viewform",
-  international: "https://docs.google.com/forms/d/e/1FAIpQLSf-J7l4OzvbPmbhnaiY-32Brrt2SUHMkxS7ljNA3VrZptQmfQ/viewform",
+  thailand: "https://forms.gle/beQaoWedySFHTchk7",
+  indonesia: "https://example.com/register/indonesia",
+  taiwan: "https://forms.gle/yLA2ZuvdxvgVvVLm8",
+  vietnam: "https://example.com/register/vietnam",
+  cambodia: "https://forms.gle/yLA2ZuvdxvgVvVLm8",
+  other: "https://example.com/register/other",
 };
 
 export const registrationOptions = [
@@ -26,11 +31,33 @@ export const registrationOptions = [
     audience: "thailand",
   },
   {
-    href: registrationLinks.international,
-    label: "Register (International)",
-    audience: "international",
+    href: registrationLinks.cambodia,
+    label: "Register (Cambodia)",
+    audience: "cambodia",
+  },
+  {
+    href: registrationLinks.indonesia,
+    label: "Register (Indonesia)",
+    audience: "indonesia",
+  },
+  {
+    href: registrationLinks.taiwan,
+    label: "Register (Taiwan)",
+    audience: "taiwan",
+  },
+  {
+    href: registrationLinks.vietnam,
+    label: "Register (Vietnam)",
+    audience: "vietnam",
+  },
+  {
+    href: registrationLinks.other,
+    label: "Register (Other)",
+    audience: "other",
   },
 ] as const;
+
+export type RegistrationAudience = (typeof registrationOptions)[number]["audience"];
 
 export const videoPromo = {
   src: "/promoVideo.mp4",
@@ -137,6 +164,7 @@ export const contactInfo = {
 
 export const socialLinks = {
   instagram: "https://www.instagram.com/ismp_seacon/",
+  spotify: "https://open.spotify.com/playlist/0rGDwChR3pzIJ61FuZdKXC?si=78c65d333ca24ce1",
 };
 
 export const announcementsList = [

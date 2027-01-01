@@ -1,15 +1,13 @@
-import { registrationOptions } from "@/lib/conference";
+import RegistrationIcon from "@/components/RegistrationIcons";
+import {
+  registrationOptions,
+  type RegistrationAudience,
+} from "@/lib/conference";
 
 type RegistrationButtonsProps = {
-  classNameByAudience: {
-    thailand: string;
-    international: string;
-  };
+  classNameByAudience: Record<RegistrationAudience, string>;
   containerClassName?: string;
-  ariaLabelByAudience?: {
-    thailand?: string;
-    international?: string;
-  };
+  ariaLabelByAudience?: Partial<Record<RegistrationAudience, string>>;
 };
 
 export default function RegistrationButtons({
@@ -28,7 +26,10 @@ export default function RegistrationButtons({
           aria-label={ariaLabelByAudience?.[option.audience]}
           className={classNameByAudience[option.audience]}
         >
-          {option.label}
+          <span className="inline-flex items-center gap-2">
+            <RegistrationIcon audience={option.audience} />
+            <span>{option.label}</span>
+          </span>
         </a>
       ))}
     </div>
