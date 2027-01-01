@@ -4,7 +4,7 @@ A marketing and registration landing page for the ISMP Southeast Asia Conference
 
 ## Overview
 
-This repo contains a single-page conference website aimed at students and international attendees traveling to Bangkok, Thailand from March 11 to March 13, 2027.
+This repo contains a single-page conference website aimed at students and international attendees traveling to Bangkok, Thailand from March 11 to March 14, 2027.
 
 Key features:
 - Hero section with conference title, dates, location, and registration buttons

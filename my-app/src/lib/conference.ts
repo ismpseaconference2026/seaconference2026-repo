@@ -11,7 +11,7 @@ export type ScheduleDay = {
 
 export type ConferenceSchedule = Record<string, ScheduleDay>;
 
-export const conferenceDates = "Thursday March 11 - Saturday March 13";
+export const conferenceDates = "Thursday March 11 - Sunday March 14";
 export const conferenceLocation = "Bangkok, Thailand";
 
 export const registrationLinks = {
@@ -59,14 +59,26 @@ export const schedules: ConferenceSchedule = {
   day3: {
     date: "Day 3 - Saturday - March 13, 2027",
     events: [
-      { time: "07:00", title: "Check-Out", location: "Conference Hall" },
       { time: "07:00", title: "Breakfast", location: "Breakfast Hall" },
       { time: "08:00", title: "Plenary Session 1", location: "Conference Hall" },
-      { time: "09:00", title: "Workshop Session 1", location: "Conference Hall" },
+      { time: "12:00", title: "Lunch", location: "Conference Hall" },
+      { time: "14:00", title: "Workshop Session 1", location: "Conference Hall" },
+      { time: "15:00", title: "Workshop Session 2", location: "Conference Hall" },
+      { time: "16:30", title: "Dinner", location: "Conference Hall" },
+      { time: "17:30", title: "Plenary Session 2", location: "Conference Hall" },
+    ],
+  },
+  day4: {
+    date: "Day 4 - Sunday - March 14, 2027",
+    events: [
+      { time: "07:00", title: "Check-Out", location: "Conference Hall" },
+      { time: "07:00", title: "Breakfast", location: "Breakfast Hall" },
+      { time: "08:00", title: "Workshop Session 3", location: "Conference Hall" },
+      { time: "09:00", title: "Plenary Session 3", location: "Conference Hall" },
       { time: "11:00", title: "Lunch", location: "Conference Hall" },
-      { time: "12:00", title: "Plenary Session 2", location: "Conference Hall" },
-      { time: "13:30", title: "Workshop Session 2", location: "Conference Hall" },
+      { time: "12:00", title: "Plenary Session 4", location: "Conference Hall" },
       { time: "15:30", title: "Departure and Travel", location: "The Grace Amphawa" },
+      { time: "18:00", title: "Dinner", location: "Samut Sakhon" },
     ],
   },
 };
@@ -78,7 +90,7 @@ export const packingList = [
   "Extra cash¹",
   "Shower slippers",
   "Sports clothes and shoes",
-  "Clothes for 3 days and 2 nights²",
+  "Clothes for 4 days and 3 nights²",
   "Pajamas",
   "Hat",
   "Sunscreen",
@@ -161,7 +173,7 @@ export const announcementsList = [
   },
   {
     title: "Welcome to SEA Conference 2027",
-    message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2027! The conference will be held at The Grace Amphawa in Bangkok, Thailand from March 11-13.",
+    message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2027! The conference will be held at The Grace Amphawa in Bangkok, Thailand from March 11-14.",
     date: "March 8, 2027",
   },
 ];
