@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Southeast Asia Conference 2026",
-  description: "ISMP's Southeast Asia Conference 2026",
+  title: "Southeast Asia Conference 2027",
+  description: "ISMP's Southeast Asia Conference 2027",
 };
 
 export default function RootLayout({

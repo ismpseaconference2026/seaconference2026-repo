@@ -11,7 +11,7 @@ export type ScheduleDay = {
 
 export type ConferenceSchedule = Record<string, ScheduleDay>;
 
-export const conferenceDates = "Thursday April 23 - Sunday April 26";
+export const conferenceDates = "Thursday March 11 - Sunday March 14";
 export const conferenceLocation = "Bangkok, Thailand";
 
 export const registrationLinks = {
@@ -39,14 +39,14 @@ export const videoPromo = {
 
 export const schedules: ConferenceSchedule = {
   day1: {
-    date: "Day 1 - Thursday - April 23, 2026",
+    date: "Day 1 - Thursday - March 11, 2027",
     events: [
       { time: "19:00", title: "Arrival in Thailand", location: "Airports" },
       { time: "21:00", title: "Welcome and Registration", location: "The Grace Amphawa" },
     ],
   },
   day2: {
-    date: "Day 2 - Friday - April 24, 2026",
+    date: "Day 2 - Friday - March 12, 2027",
     events: [
       { time: "08:00", title: "Breakfast", location: "Breakfast Hall" },
       { time: "09:00", title: "Orientation", location: "Conference Hall" },
@@ -57,7 +57,7 @@ export const schedules: ConferenceSchedule = {
     ],
   },
   day3: {
-    date: "Day 3 - Saturday - April 25, 2026",
+    date: "Day 3 - Saturday - March 13, 2027",
     events: [
       { time: "07:00", title: "Breakfast", location: "Breakfast Hall" },
       { time: "08:00", title: "Plenary Session 1", location: "Conference Hall" },
@@ -69,7 +69,7 @@ export const schedules: ConferenceSchedule = {
     ],
   },
   day4: {
-    date: "Day 4 - Sunday - April 26, 2026",
+    date: "Day 4 - Sunday - March 14, 2027",
     events: [
       { time: "07:00", title: "Check-Out", location: "Conference Hall" },
       { time: "07:00", title: "Breakfast", location: "Breakfast Hall" },
@@ -90,7 +90,7 @@ export const packingList = [
   "Extra cash¹",
   "Shower slippers",
   "Sports clothes and shoes",
-  "Clothes for 3 days and 3 nights²",
+  "Clothes for 4 days and 3 nights²",
   "Pajamas",
   "Hat",
   "Sunscreen",
@@ -134,7 +134,7 @@ export const workshopInfo = {
 export const contactInfo = {
   email: "ismpthailand@gmail.com",
   cc: "aj@internationalmentorship.org",
-  subject: "SEA Conference 2026 Inquiry",
+  subject: "SEA Conference 2027 Inquiry",
 };
 
 export const socialLinks = {
@@ -146,7 +146,7 @@ export const announcementsList = [
   {
     title: "Workshops Sign Up Form",
     message: "Sign ups for conference workshops are now open. Please fill out the form to indicate which workshops you would like to attend.",
-    date: "April 22, 2026",
+    date: "March 11, 2027",
     cta: {
       text: "View Form",
       href: workshopInfo.workshopGoogleFormLink,
@@ -155,7 +155,7 @@ export const announcementsList = [
   {
     title: "Travel Information Update",
     message: "International travelers: travel information between the conference and the Thailand airport has been communicated to your mentors. Please reach out to your mentors if you have any questions.\nThailand attendees: travel information to and from the conference has been communicated through the LINE group. Please reach out to a mentor if you are not in the LINE group.",
-    date: "April 22, 2026",
+    date: "March 11, 2027",
   },
   {
     title: "Canva Slides Assignment",
@@ -164,16 +164,16 @@ export const announcementsList = [
       text: "View Assignment",
       href: "#canva-assignment",
     },
-    date: "April 20, 2026",
+    date: "March 9, 2027",
   },
   {
     title: "Registration Reminder",
     message: "Don't forget to register for the conference! We have separate registration forms for Thailand-based and international participants. Please complete your registration as soon as possible.",
-    date: "April 19, 2026",
+    date: "March 8, 2027",
   },
   {
-    title: "Welcome to SEA Conference 2026",
-    message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2026! The conference will be held at The Grace Amphawa in Bangkok, Thailand from April 23-26.",
-    date: "April 19, 2026",
+    title: "Welcome to SEA Conference 2027",
+    message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2027! The conference will be held at The Grace Amphawa in Bangkok, Thailand from March 11-14.",
+    date: "March 8, 2027",
   },
 ];

@@ -29,7 +29,7 @@ export default function Footer() {
           </a>
         </div>
         <div className="border-t border-slate-200 pt-6 text-sm text-center">
-          © 2026 ISMP Southeast Asia Conference. All rights reserved.
+          © 2027 ISMP Southeast Asia Conference. All rights reserved.
         </div>
       </div>
     </footer>

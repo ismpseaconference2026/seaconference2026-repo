@@ -33,8 +33,8 @@ const internationalRegistrationClassName =
 // FAQ Data
 const faqList: FAQItem[] = [
   {
-    question: "When is the SEA Conference 2026?",
-    content: "The conference will be held from Thursday, April 23 to Sunday, April 26, 2026 in Bangkok, Thailand.",
+    question: "When is the SEA Conference 2027?",
+    content: "The conference will be held from Thursday, March 11 to Sunday, March 14, 2027 in Bangkok, Thailand.",
   },
   {
     question: "Where is the conference venue?",
@@ -179,7 +179,7 @@ export default function FAQSection() {
         title="The Grace Amphawa"
         imageUrl="/the_grace_amphawa.jpeg"
         imageAlt="The Grace Amphawa"
-        description="Our conference venue located in Samut Songkhram province, approximately 1 hour from Bangkok. Experience the beautiful riverside setting for our April 23-26 conference."
+        description="Our conference venue located in Samut Songkhram province, approximately 1 hour from Bangkok. Experience the beautiful riverside setting for our March 11-14 conference."
         ctaButton={{
           text: "View on Google Maps",
           href: "https://maps.app.goo.gl/QRExM3U9soUWpNMc8",
