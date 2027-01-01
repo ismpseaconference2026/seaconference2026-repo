@@ -14,13 +14,13 @@ export type ConferenceSchedule = Record<string, ScheduleDay>;
 export const conferenceDates = "Thursday March 11 - Sunday March 14";
 export const conferenceLocation = "Bangkok, Thailand";
 
-// TODO: Replace placeholder URLs with real registration form links
+// TODO: Replace placeholder URLs for Indonesia, Vietnam, and Other with real registration form links
 export const registrationLinks = {
-  thailand: "https://docs.google.com/forms/d/e/1FAIpQLSepAU0XP41ak7J53_-2-dUW_EXvZ4LoREgJPMGjvZ1MrzBuew/viewform",
+  thailand: "https://forms.gle/beQaoWedySFHTchk7",
   indonesia: "https://example.com/register/indonesia",
-  taiwan: "https://example.com/register/taiwan",
+  taiwan: "https://forms.gle/yLA2ZuvdxvgVvVLm8",
   vietnam: "https://example.com/register/vietnam",
-  cambodia: "https://example.com/register/cambodia",
+  cambodia: "https://forms.gle/yLA2ZuvdxvgVvVLm8",
   other: "https://example.com/register/other",
 };
 

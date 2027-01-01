@@ -4,8 +4,11 @@ import type { RegistrationAudience } from "@/lib/conference";
 const defaultOptionClassName =
   "rounded-xl bg-blue-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-600";
 
+const thailandOptionClassName =
+  "rounded-xl bg-yellow-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-yellow-300";
+
 const defaultOptionClassNames: Record<RegistrationAudience, string> = {
-  thailand: defaultOptionClassName,
+  thailand: thailandOptionClassName,
   indonesia: defaultOptionClassName,
   taiwan: defaultOptionClassName,
   vietnam: defaultOptionClassName,
