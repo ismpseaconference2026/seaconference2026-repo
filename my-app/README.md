@@ -65,6 +65,43 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 - The schedule data and packing list are defined in `src/lib/conference.ts`.
 - The site uses client state to switch the active conference day in the schedule section.
 
+## Announcements
+
+Active announcements live in `announcementsList` in `src/lib/conference.ts` (newest first; the first entry is highlighted as "Latest"). The announcements below were removed from the site and can be added back over time as their dates get closer. Note: the "Registration Reminder" announcement also rendered an inline registration dropdown — see the note below the list.
+
+```ts
+{
+  title: "Workshops Sign Up Form",
+  message: "Sign ups for conference workshops are now open. Please fill out the form to indicate which workshops you would like to attend.",
+  date: "March 11, 2027",
+  cta: {
+    text: "View Form",
+    href: workshopInfo.workshopGoogleFormLink,
+  },
+},
+{
+  title: "Travel Information Update",
+  message: "International travelers: travel information between the conference and the Thailand airport has been communicated to your mentors. Please reach out to your mentors if you have any questions.\nThailand attendees: travel information to and from the conference has been communicated through the LINE group. Please reach out to a mentor if you are not in the LINE group.",
+  date: "March 11, 2027",
+},
+{
+  title: "Canva Slides Assignment",
+  message: "Please complete the Canva slides assignment as part of your conference preparation. Fill out the template with your information, download it as a PDF, and upload it to the form. This is a required pre-conference submission.",
+  cta: {
+    text: "View Assignment",
+    href: "#canva-assignment",
+  },
+  date: "March 9, 2027",
+},
+{
+  title: "Registration Reminder",
+  message: "Don't forget to register for the conference! We have separate registration forms for Thailand-based and international participants. Please complete your registration as soon as possible.",
+  date: "March 8, 2027",
+},
+```
+
+To re-add one, paste the object at the top of `announcementsList` (keeping newest first). For the "Registration Reminder" announcement, `AnnouncementsSection.tsx` previously also rendered an inline `RegistrationDropdown` when `announcement.title === "Registration Reminder"`; re-add that block if you want the dropdown to appear inside the announcement card again.
+
 ## Deployment
 
 This app can be deployed on Vercel or any hosting platform that supports Next.js.
