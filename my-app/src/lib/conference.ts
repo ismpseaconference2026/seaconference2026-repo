@@ -181,6 +181,6 @@ export const announcementsList: Announcement[] = [
   {
     title: "Welcome to SEA Conference 2027",
     message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2027! The conference will be held at The Grace Amphawa in Bangkok, Thailand from March 11-14.",
-    date: "March 8, 2027",
+    date: "January 1, 2027",
   },
 ];
