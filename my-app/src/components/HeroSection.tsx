@@ -8,10 +8,6 @@ const registerDropdownButtonClassName =
   "flex cursor-pointer list-none items-center gap-2 rounded-xl border border-white/30 bg-white/10 px-4 py-2 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-white/50 hover:bg-white/20";
 const registerDropdownPanelClassName =
   "absolute left-1/2 top-[calc(100%+0.75rem)] z-50 flex w-[min(20rem,calc(100vw-2rem))] -translate-x-1/2 flex-col gap-2 rounded-2xl border border-white/30 bg-white/95 p-3 shadow-xl backdrop-blur-sm";
-const thailandRegistrationClassName =
-  "rounded-xl bg-yellow-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-yellow-300";
-const internationalRegistrationClassName =
-  "rounded-xl bg-blue-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-600";
 
 function HeroBackground() {
   return (
@@ -52,14 +48,8 @@ export default function HeroSection() {
             <RegistrationDropdown
               buttonClassName={registerDropdownButtonClassName}
               panelClassName={registerDropdownPanelClassName}
-              thailandClassName={thailandRegistrationClassName}
-              internationalClassName={internationalRegistrationClassName}
               groupClass="group"
               wrapperClassName="relative"
-              ariaLabel={{
-                thailand: "Register for the Thailand conference",
-                international: "Register for international attendees",
-              }}
             />
           </div>
 

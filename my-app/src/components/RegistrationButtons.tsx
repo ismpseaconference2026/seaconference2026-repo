@@ -1,15 +1,12 @@
-import { registrationOptions } from "@/lib/conference";
+import {
+  registrationOptions,
+  type RegistrationAudience,
+} from "@/lib/conference";
 
 type RegistrationButtonsProps = {
-  classNameByAudience: {
-    thailand: string;
-    international: string;
-  };
+  classNameByAudience: Record<RegistrationAudience, string>;
   containerClassName?: string;
-  ariaLabelByAudience?: {
-    thailand?: string;
-    international?: string;
-  };
+  ariaLabelByAudience?: Partial<Record<RegistrationAudience, string>>;
 };
 
 export default function RegistrationButtons({
