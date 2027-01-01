@@ -31,6 +31,11 @@ export const registrationOptions = [
     audience: "thailand",
   },
   {
+    href: registrationLinks.cambodia,
+    label: "Register (Cambodia)",
+    audience: "cambodia",
+  },
+  {
     href: registrationLinks.indonesia,
     label: "Register (Indonesia)",
     audience: "indonesia",
@@ -44,11 +49,6 @@ export const registrationOptions = [
     href: registrationLinks.vietnam,
     label: "Register (Vietnam)",
     audience: "vietnam",
-  },
-  {
-    href: registrationLinks.cambodia,
-    label: "Register (Cambodia)",
-    audience: "cambodia",
   },
   {
     href: registrationLinks.other,
