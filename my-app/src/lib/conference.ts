@@ -157,35 +157,17 @@ export const socialLinks = {
   spotify: "https://open.spotify.com/playlist/0rGDwChR3pzIJ61FuZdKXC?si=78c65d333ca24ce1",
 };
 
-export const announcementsList = [
-  {
-    title: "Workshops Sign Up Form",
-    message: "Sign ups for conference workshops are now open. Please fill out the form to indicate which workshops you would like to attend.",
-    date: "March 11, 2027",
-    cta: {
-      text: "View Form",
-      href: workshopInfo.workshopGoogleFormLink,
-    },
-  },
-  {
-    title: "Travel Information Update",
-    message: "International travelers: travel information between the conference and the Thailand airport has been communicated to your mentors. Please reach out to your mentors if you have any questions.\nThailand attendees: travel information to and from the conference has been communicated through the LINE group. Please reach out to a mentor if you are not in the LINE group.",
-    date: "March 11, 2027",
-  },
-  {
-    title: "Canva Slides Assignment",
-    message: "Please complete the Canva slides assignment as part of your conference preparation. Fill out the template with your information, download it as a PDF, and upload it to the form. This is a required pre-conference submission.",
-    cta: {
-      text: "View Assignment",
-      href: "#canva-assignment",
-    },
-    date: "March 9, 2027",
-  },
-  {
-    title: "Registration Reminder",
-    message: "Don't forget to register for the conference! We have separate registration forms for Thailand-based and international participants. Please complete your registration as soon as possible.",
-    date: "March 8, 2027",
-  },
+export type Announcement = {
+  title: string;
+  message: string;
+  date?: string;
+  cta?: {
+    text: string;
+    href: string;
+  };
+};
+
+export const announcementsList: Announcement[] = [
   {
     title: "Welcome to SEA Conference 2027",
     message: "We are excited to welcome you to the ISMP Southeast Asian Conference 2027! The conference will be held at The Grace Amphawa in Bangkok, Thailand from March 11-13.",
